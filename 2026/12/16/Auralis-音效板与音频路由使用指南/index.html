@@ -3,54 +3,51 @@
 <head>
   <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width">
-<meta name="theme-color" content="#222"><meta name="generator" content="Hexo 7.3.0">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
 
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
-  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon.svg">
+  <link rel="mask-icon" href="/images/favicon.svg" color="#222">
 
 <link rel="stylesheet" href="/css/main.css">
 
 
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha256-dABdfBfUoC8vJUBOwGVdm8L9qlMWaHTIfXt+7GnZCIo=" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"example.com","root":"/","images":"/images","scheme":"Muse","darkmode":false,"version":"8.23.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"copycode":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"majiko-z.github.io","root":"/","images":"/images","scheme":"Pisces","darkmode":true,"version":"8.23.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"copycode":{"enable":true,"style":null,"show_result":true},"fold":{"enable":false,"height":500},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":true,"lazyload":true,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="你可能遇到过这种需求：打游戏时想在语音频道里放一段音效，直播时想把系统声音和自己播放的音乐分开控制，或者开会时想把某一段音频直接送进麦克风。通常的做法是找一堆工具拼起来，或者忍受一个只能“点一下放一声”的古早音效板。 Auralis（中文名“聆境”）是我为此写的一个 Windows 桌面工具。它把 16 槽位音效板、播放器式的播放控制 和 音频路由 放在一个本地应用里，所有素材只引用本地文件，不上">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Auralis：把音效、音乐和系统声音送进任何软件">
-<meta property="og:url" content="http://example.com/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/index.html">
-<meta property="og:site_name" content="Hexo">
+<meta property="og:url" content="https://majiko-z.github.io/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/index.html">
+<meta property="og:site_name" content="yaohui 的博客">
 <meta property="og:description" content="你可能遇到过这种需求：打游戏时想在语音频道里放一段音效，直播时想把系统声音和自己播放的音乐分开控制，或者开会时想把某一段音频直接送进麦克风。通常的做法是找一堆工具拼起来，或者忍受一个只能“点一下放一声”的古早音效板。 Auralis（中文名“聆境”）是我为此写的一个 Windows 桌面工具。它把 16 槽位音效板、播放器式的播放控制 和 音频路由 放在一个本地应用里，所有素材只引用本地文件，不上">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/images/20261216-auralis-soundboard.png">
-<meta property="og:image" content="http://example.com/images/20261216-auralis-vbcable.png">
-<meta property="og:image" content="http://example.com/images/20261216-auralis-transport.png">
-<meta property="og:image" content="http://example.com/images/20261216-auralis-capture.png">
-<meta property="og:image" content="http://example.com/images/20261216-auralis-library.png">
-<meta property="og:image" content="http://example.com/images/20261216-auralis-devices.png">
+<meta property="og:image" content="https://majiko-z.github.io/images/20261216-auralis-soundboard.png">
+<meta property="og:image" content="https://majiko-z.github.io/images/20261216-auralis-vbcable.png">
+<meta property="og:image" content="https://majiko-z.github.io/images/20261216-auralis-transport.png">
+<meta property="og:image" content="https://majiko-z.github.io/images/20261216-auralis-capture.png">
+<meta property="og:image" content="https://majiko-z.github.io/images/20261216-auralis-library.png">
+<meta property="og:image" content="https://majiko-z.github.io/images/20261216-auralis-devices.png">
 <meta property="article:published_time" content="2026-12-16T06:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-15T17:02:00.738Z">
+<meta property="article:modified_time" content="2026-12-15T17:38:29.884Z">
 <meta property="article:author" content="yaohui">
-<meta property="article:tag" content="使用指南">
 <meta property="article:tag" content="Auralis">
-<meta property="article:tag" content="音频路由">
-<meta property="article:tag" content="Windows">
-<meta property="article:tag" content="Tauri">
+<meta property="article:tag" content="使用指南">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://example.com/images/20261216-auralis-soundboard.png">
+<meta name="twitter:image" content="https://majiko-z.github.io/images/20261216-auralis-soundboard.png">
 
 
-<link rel="canonical" href="http://example.com/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
+<link rel="canonical" href="https://majiko-z.github.io/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
 
 
-<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"http://example.com/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/","path":"2026/12/16/Auralis-音效板与音频路由使用指南/","title":"Auralis：把音效、音乐和系统声音送进任何软件"}</script>
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://majiko-z.github.io/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/","path":"2026/12/16/Auralis-音效板与音频路由使用指南/","title":"Auralis：把音效、音乐和系统声音送进任何软件"}</script>
 
 <script class="next-config" data-name="calendar" type="application/json">""</script>
-<title>Auralis：把音效、音乐和系统声音送进任何软件 | Hexo</title>
+<title>Auralis：把音效、音乐和系统声音送进任何软件 | yaohui 的博客</title>
   
 
 
@@ -62,9 +59,13 @@
 
   
   <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
-<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/medium-zoom/1.1.0/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lozad.js/1.16.0/lozad.min.js" integrity="sha256-mOFREFhqmHeQbXpK2lp4nA3qooVgACfh88fpJftLBbc=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
 
-  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.4.1/search.js" integrity="sha256-1kfA5uHPf65M5cphT2dvymhkuyHPQp5A53EGZOnOLmc=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
 
 
 
@@ -82,7 +83,7 @@
   </noscript>
 </head>
 
-<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+<body itemscope itemtype="http://schema.org/WebPage">
   <div class="headband"></div>
 
   <main class="main">
@@ -100,13 +101,15 @@
 
     <a href="/" class="brand" rel="start">
       <i class="logo-line"></i>
-      <p class="site-title">Hexo</p>
+      <p class="site-title">yaohui 的博客</p>
       <i class="logo-line"></i>
     </a>
+      <p class="site-subtitle" itemprop="description">把折腾记下来</p>
   </div>
 
   <div class="site-nav-right">
     <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
     </div>
   </div>
 </div>
@@ -114,12 +117,38 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/default-index/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-文章"><a href="/posts/" rel="section"><i class="fa fa-list fa-fw"></i>文章</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
   </ul>
 </nav>
 
 
 
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
 
 </header>
         
@@ -146,7 +175,7 @@
         <div class="site-overview-wrap sidebar-panel">
           <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
   <p class="site-author-name" itemprop="name">yaohui</p>
-  <div class="site-description" itemprop="description">just a blog</div>
+  <div class="site-description" itemprop="description">个人技术博客，记录项目、工具和踩过的坑。</div>
 </div>
 <div class="site-state-wrap animated">
   <nav class="site-state">
@@ -163,7 +192,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">13</span>
+        <span class="site-state-item-count">5</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -190,7 +219,7 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
+    <link itemprop="mainEntityOfPage" href="https://majiko-z.github.io/2026/12/16/Auralis-%E9%9F%B3%E6%95%88%E6%9D%BF%E4%B8%8E%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
       <meta itemprop="image" content="/images/avatar.gif">
@@ -198,12 +227,12 @@
     </span>
 
     <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Hexo">
-      <meta itemprop="description" content="just a blog">
+      <meta itemprop="name" content="yaohui 的博客">
+      <meta itemprop="description" content="个人技术博客，记录项目、工具和踩过的坑。">
     </span>
 
     <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content="Auralis：把音效、音乐和系统声音送进任何软件 | Hexo">
+      <meta itemprop="name" content="Auralis：把音效、音乐和系统声音送进任何软件 | yaohui 的博客">
       <meta itemprop="description" content="">
     </span>
       <header class="post-header">
@@ -218,9 +247,8 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">发表于</span>
-      
 
-      <time title="创建时间：2026-12-16 14:00:00 / 修改时间：01:02:00" itemprop="dateCreated datePublished" datetime="2026-12-16T14:00:00+08:00">2026-12-16</time>
+      <time title="创建时间：2026-12-16 14:00:00" itemprop="dateCreated datePublished" datetime="2026-12-16T14:00:00+08:00">2026-12-16</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -253,7 +281,7 @@
 <li><strong>音乐播放器式播放控制</strong><br>音效板内置 NOW PLAYING：拖动进度、暂停&#x2F;继续、上一首&#x2F;下一首、停止当前、连续播放。</li>
 <li><strong>音频路由</strong><br>主输出、语音输出、系统回环、应用采集；把 Auralis 的混音送到扬声器、OBS、会议，或通过虚拟音频线送进游戏语音&#x2F;聊天软件的麦克风。</li>
 </ol>
-<p><img src="/images/20261216-auralis-soundboard.png" alt="音效板主界面"></p>
+<p><img data-src="/images/20261216-auralis-soundboard.png" alt="音效板主界面"></p>
 <hr>
 <h2 id="下载与安装"><a href="#下载与安装" class="headerlink" title="下载与安装"></a>下载与安装</h2><h3 id="下载地址"><a href="#下载地址" class="headerlink" title="下载地址"></a>下载地址</h3><p>安装包发布在 GitHub Releases，不在仓库正文里：</p>
 <p><strong><a target="_blank" rel="noopener" href="https://github.com/Majiko-Z/auralis/releases/latest">→ 下载最新版 Auralis</a></strong></p>
@@ -294,7 +322,7 @@
 <h2 id="第一次使用：3-步"><a href="#第一次使用：3-步" class="headerlink" title="第一次使用：3 步"></a>第一次使用：3 步</h2><h3 id="第-1-步：安装-Auralis"><a href="#第-1-步：安装-Auralis" class="headerlink" title="第 1 步：安装 Auralis"></a>第 1 步：安装 Auralis</h3><p>运行 <code>Auralis_&lt;版本&gt;_x64-setup.exe</code>，按向导安装并启动。启动后可以先导入一段本地音频，点一下槽位听听看——这一步不需要任何额外配置。</p>
 <h3 id="第-2-步：安装虚拟音频线（要“送进其他应用”才需要）"><a href="#第-2-步：安装虚拟音频线（要“送进其他应用”才需要）" class="headerlink" title="第 2 步：安装虚拟音频线（要“送进其他应用”才需要）"></a>第 2 步：安装虚拟音频线（要“送进其他应用”才需要）</h3><p>如果你只想自己听，跳过这一步。要把声音送进游戏语音、Discord、OBS 或会议软件，则需要安装虚拟音频线：</p>
 <p>打开 <strong>设置 → 音频设备 → 虚拟音频线 → 安装 VB-CABLE</strong>。</p>
-<p><img src="/images/20261216-auralis-vbcable.png" alt="设置页中的 VB-CABLE 安装入口"></p>
+<p><img data-src="/images/20261216-auralis-vbcable.png" alt="设置页中的 VB-CABLE 安装入口"></p>
 <ul>
 <li>Auralis 已内置官方 VB-CABLE 安装器</li>
 <li>点击后需要 <strong>UAC 管理员权限</strong></li>
@@ -352,7 +380,7 @@
 <li>需要播完自动接下一首时，打开 <strong>连续播放</strong>。</li>
 <li>语音输出仍然送到 <code>CABLE Input</code>，游戏&#x2F;聊天软件从 <code>CABLE Output</code> 接收。</li>
 </ol>
-<p><img src="/images/20261216-auralis-transport.png" alt="音效板与 NOW PLAYING 播放控制"></p>
+<p><img data-src="/images/20261216-auralis-transport.png" alt="音效板与 NOW PLAYING 播放控制"></p>
 <blockquote>
 <p>队列范围是当前音效板的 16 个槽位，不是整个媒体库。需要“整张专辑”时，先把曲目放进音效板槽位。</p>
 </blockquote>
@@ -379,7 +407,7 @@
 </ul>
 <h3 id="场景四：应用-A-的声音送进应用-B"><a href="#场景四：应用-A-的声音送进应用-B" class="headerlink" title="场景四：应用 A 的声音送进应用 B"></a>场景四：应用 A 的声音送进应用 B</h3><p><strong>适合</strong>：把浏览器、音乐软件或游戏 A 的声音送进另一个聊天或直播软件 B。</p>
 <p>前提：Windows 11 22H2（Build 22621）或更高版本，且 A 必须实际在播放声音。</p>
-<p><img src="/images/20261216-auralis-capture.png" alt="应用采集页面"></p>
+<p><img data-src="/images/20261216-auralis-capture.png" alt="应用采集页面"></p>
 <ol>
 <li><strong>应用采集</strong> → 添加应用 A。</li>
 <li>A 正常播放音频。</li>
@@ -425,7 +453,7 @@
 </ol>
 <p>这条路径不需要管理员权限，也不安装驱动。</p>
 <h3 id="场景七：整理素材库、搜索和批量操作"><a href="#场景七：整理素材库、搜索和批量操作" class="headerlink" title="场景七：整理素材库、搜索和批量操作"></a>场景七：整理素材库、搜索和批量操作</h3><p><strong>适合</strong>：素材很多，需要找语音包、按分区管理、批量打标签。</p>
-<p><img src="/images/20261216-auralis-library.png" alt="媒体库页面"></p>
+<p><img data-src="/images/20261216-auralis-library.png" alt="媒体库页面"></p>
 <ul>
 <li><strong>媒体库</strong>：查看全部素材，按标题&#x2F;路径搜索</li>
 <li>支持已分配&#x2F;未分配&#x2F;缺失筛选</li>
@@ -448,7 +476,7 @@
 <li>设置 → 版本与诊断 → 导出诊断包，查看设备&#x2F;路由状态（不包含音频内容）。</li>
 </ol>
 <hr>
-<h2 id="音频设备设置"><a href="#音频设备设置" class="headerlink" title="音频设备设置"></a>音频设备设置</h2><p><img src="/images/20261216-auralis-devices.png" alt="音频设备设置页"></p>
+<h2 id="音频设备设置"><a href="#音频设备设置" class="headerlink" title="音频设备设置"></a>音频设备设置</h2><p><img data-src="/images/20261216-auralis-devices.png" alt="音频设备设置页"></p>
 <p>设置页里有几个容易混淆的选项：</p>
 <ul>
 <li><strong>主输出</strong>：你自己听的内容，一般选耳机或扬声器。</li>
@@ -580,11 +608,8 @@
 
     <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/" rel="tag"># 使用指南</a>
               <a href="/tags/Auralis/" rel="tag"># Auralis</a>
-              <a href="/tags/%E9%9F%B3%E9%A2%91%E8%B7%AF%E7%94%B1/" rel="tag"># 音频路由</a>
-              <a href="/tags/Windows/" rel="tag"># Windows</a>
-              <a href="/tags/Tauri/" rel="tag"># Tauri</a>
+              <a href="/tags/%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97/" rel="tag"># 使用指南</a>
           </div>
 
         
@@ -617,11 +642,9 @@
     &copy; 
     <span itemprop="copyrightYear">2026</span>
     <span class="with-love">
-      <i class="fa fa-heart"></i>
+      <i class="heart"></i>
     </span>
     <span class="author" itemprop="copyrightHolder">yaohui</span>
-  </div>
-  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/muse/" rel="noopener" target="_blank">NexT.Muse</a> 强力驱动
   </div>
 
     </div>
@@ -638,6 +661,7 @@
     <i class="fa fa-arrow-up fa-lg"></i>
     <span>0%</span>
   </div>
+  <div class="reading-progress-bar"></div>
 
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
